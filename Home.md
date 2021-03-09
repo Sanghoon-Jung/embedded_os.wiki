@@ -1,5 +1,5 @@
+### Hanyang ERICA, Spring 2021
 # Embedded Operating System Wiki
-## Hanyang ERICA, Spring 2021
 
 2018044166 Sanghoon Jung
 
