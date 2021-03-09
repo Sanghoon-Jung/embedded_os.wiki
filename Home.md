@@ -3,4 +3,4 @@
 Hanyang ERICA, Spring 2021
 
 ## Assignments
-* 1주차 과제
+* [week 01](week01)
