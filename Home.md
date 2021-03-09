@@ -1,8 +1,7 @@
 # Embedded Operating System Wiki
+## Hanyang ERICA, Spring 2021
 
 2018044166 Sanghoon Jung
-
-Hanyang ERICA, Spring 2021
 
 ## Assignments
 * [week 01](week01)
